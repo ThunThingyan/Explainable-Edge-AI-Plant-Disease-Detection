@@ -1,5 +1,3 @@
-# Explainable-Edge-AI-Plant-Disease-Detection
-Research implementation of an explainable Edge AI framework for plant disease detection using lightweight deep learning models and Grad-CAM visual explanations.
 
 # Explainable Edge AI Framework for Real-Time Plant Disease Detection Using Lightweight Transfer Learning
 
